@@ -2,7 +2,7 @@
 
 # Papliba Community
 
-Ask questions, share ideas, and show what you’re building with Papliba Mail, Call Assistant, and Triggers.
+Call Assistant is Papliba’s flagship product. It turns meeting recordings into notes and follow-ups. Ask questions, suggest features, or share how you use it. Questions about Papliba Mail and Papliba Triggers are welcome here too.
 
 | What would you like to do? | Where to go |
 | --- | --- |
@@ -11,4 +11,4 @@ Ask questions, share ideas, and show what you’re building with Papliba Mail, C
 | Suggest a feature | [Ideas](https://github.com/papliba/community/discussions/categories/ideas) |
 | Share something you made | [Show and tell](https://github.com/papliba/community/discussions/categories/show-and-tell) |
 
-Explore [Papliba’s products](https://papliba.com/) or try the [Call Assistant sample](https://papliba.com/products/call-assistant/#sample).
+Try the [Call Assistant sample](https://papliba.com/products/call-assistant/#sample) or explore [Papliba’s products](https://papliba.com/).
