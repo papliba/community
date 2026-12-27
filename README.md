@@ -11,6 +11,7 @@ Official community hub for **[Papliba Workbench](https://papliba.com/)** — rep
 | What would you like to do? | Where to go |
 | --- | --- |
 | Say hello | [Welcome to the Papliba Community](https://github.com/papliba/community/discussions/1) |
+| Live chat with builders & users | [Papliba Workbench Discord](https://discord.gg/NQWrKtW8Ew) |
 | Ask for help or setup support | [Q&A](https://github.com/papliba/community/discussions/categories/q-a) |
 | Suggest a feature or preset | [Ideas](https://github.com/papliba/community/discussions/categories/ideas) |
 | Share a `workbench.yaml` workflow | [Show and tell](https://github.com/papliba/community/discussions/categories/show-and-tell) |
