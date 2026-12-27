@@ -1,0 +1,37 @@
+title: "[Q&A] "
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for asking in the Papliba Community! Please never paste API tokens, PATs, or private company secrets.
+  - type: dropdown
+    id: host
+    attributes:
+      label: Developer tool / host
+      options:
+        - VS Code
+        - VS Code Fork (Cursor, Windsurf, Kiro, Trae, VSCodium, etc.)
+        - GitHub Copilot Desktop / CLI
+        - OpenAI Codex (Desktop / CLI)
+        - Google Antigravity
+        - Claude Desktop / Claude Code
+        - T3 Code / Sunny Code
+        - Zed / OpenCode / JetBrains / Other MCP client
+        - Enterprise Server (/admin, Entra ID, SCIM, Helm)
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Papliba Workbench version & OS
+      placeholder: "e.g., v0.5.0 on macOS 15 / Windows 11 / Ubuntu 24.04"
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: What are you trying to do?
+      description: Describe your goal, what you tried, and any error message or sanitized workbench.yaml snippet.
+    validations:
+      required: true

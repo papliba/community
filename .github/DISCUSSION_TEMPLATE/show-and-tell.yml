@@ -1,0 +1,13 @@
+title: "[Show and tell] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Show off a `workbench.yaml` workflow, custom swimlane layout, theme, or multi-tool AI agent setup! Remember to remove any internal URLs or tokens before sharing.
+  - type: textarea
+    id: overview
+    attributes:
+      label: What did you build?
+      description: Share your workflow, sanitized workbench.yaml, or screenshots.
+    validations:
+      required: true
