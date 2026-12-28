@@ -6,7 +6,7 @@
 
 # Papliba Community
 
-Official community hub for **[Papliba Workbench](https://papliba.com/)** — repo-defined AI workflow boards (`workbench.yaml`), local multi-CLI AI runners, and self-hosted enterprise governance across 28 developer tools.
+Official community hub for **[Papliba Workbench v0.6.0](https://papliba.com/)** — the pure unified AI workflow Web App (`npx papliba-workbench --open` on `127.0.0.1:4321`, or self-hosted via Docker & Kubernetes Helm) for repo-defined `workbench.yaml` DAGs, 7 direct local AI CLIs, multi-cloud AI runners, workflow presets, and self-hosted Enterprise SSO/RBAC.
 
 | What would you like to do? | Where to go |
 | --- | --- |
@@ -23,9 +23,9 @@ Official community hub for **[Papliba Workbench](https://papliba.com/)** — rep
 
 - **Product & Downloads:** [papliba.com](https://papliba.com/)
 - **Documentation:** [papliba.com/docs/](https://papliba.com/docs/)
-- **Setup Guide (VS Code & forks, Copilot, Codex, Antigravity, Claude, T3 Code & more):** [papliba.com/workbench/](https://papliba.com/workbench/)
+- **Setup & Self-Hosting Guide (Local `npx`, Docker, Kubernetes Helm, 7 Local AI CLIs & Multi-Cloud AI):** [papliba.com/workbench/](https://papliba.com/workbench/)
 - **Releases & Checksums:** [papliba.com/releases/](https://papliba.com/releases/)
-- **Enterprise Control Plane & Pilots:** [papliba.com/enterprise/](https://papliba.com/enterprise/) (`sunny@papliba.com`)
+- **Enterprise Web App & Control Plane (SSO, RBAC, SCIM, Pilots):** [papliba.com/enterprise/](https://papliba.com/enterprise/) (`sunny@papliba.com`)
 
 ---
 

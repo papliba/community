@@ -4,7 +4,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Share an idea for Papliba Workbench — new workflow presets, connector filters, tool integrations, or enterprise governance controls.
+        Share an idea for Papliba Workbench — new workflow presets, connector filters, local or multi-cloud AI runners, Web App capabilities, or Enterprise governance controls.
   - type: textarea
     id: problem
     attributes:
@@ -16,6 +16,6 @@ body:
     id: proposal
     attributes:
       label: Proposed solution
-      description: How would you expect it to work in workbench.yaml, the UI, MCP, or Enterprise Server?
+      description: How would you expect it to work in workbench.yaml, the unified Web App, CLI/Docker/Helm, or Enterprise Server?
     validations:
       required: true

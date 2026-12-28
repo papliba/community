@@ -6,26 +6,23 @@ body:
       value: |
         Thanks for asking in the Papliba Community! Please never paste API tokens, PATs, or private company secrets.
   - type: dropdown
-    id: host
+    id: deployment
     attributes:
-      label: Developer tool / host
+      label: Deployment mode / AI runner
       options:
-        - VS Code
-        - VS Code Fork (Cursor, Windsurf, Kiro, Trae, VSCodium, etc.)
-        - GitHub Copilot Desktop / CLI
-        - OpenAI Codex (Desktop / CLI)
-        - Google Antigravity
-        - Claude Desktop / Claude Code
-        - T3 Code / Sunny Code
-        - Zed / OpenCode / JetBrains / Other MCP client
-        - Enterprise Server (/admin, Entra ID, SCIM, Helm)
+        - Local Web App (npx papliba-workbench --open / 127.0.0.1:4321)
+        - Self-Hosted Standard Web App (CLI --host / Docker)
+        - Self-Hosted Enterprise Web App & Control Plane (Docker Compose / Kubernetes Helm)
+        - Local AI CLI Runner (Claude Code, Codex, Antigravity, Copilot CLI, T3 Code, Gemini CLI, OpenCode)
+        - Multi-Cloud AI Runner (Azure AI Foundry, AWS Bedrock, GCP Vertex, Databricks, Snowflake, OCI, Cloudflare, Hosted/Remote)
+        - Workflow YAML, Presets & Connectors (Jira, ServiceNow, Confluence, Azure)
     validations:
       required: true
   - type: input
     id: version
     attributes:
-      label: Papliba Workbench version & OS
-      placeholder: "e.g., v0.5.0 on macOS 15 / Windows 11 / Ubuntu 24.04"
+      label: Papliba Workbench version, OS & browser
+      placeholder: "e.g., v0.6.0 on macOS 15 / Windows 11 / Ubuntu 24.04 / Docker (Chrome)"
     validations:
       required: true
   - type: textarea

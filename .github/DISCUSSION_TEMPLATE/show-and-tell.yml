@@ -3,7 +3,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Show off a `workbench.yaml` workflow, custom swimlane layout, theme, or multi-tool AI agent setup! Remember to remove any internal URLs or tokens before sharing.
+        Show off a `workbench.yaml` workflow, preset, custom swimlane layout, theme, or multi-CLI / multi-cloud AI setup! Remember to remove any internal URLs or tokens before sharing.
   - type: textarea
     id: overview
     attributes:
